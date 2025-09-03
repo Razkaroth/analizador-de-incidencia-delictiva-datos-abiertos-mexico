@@ -10,7 +10,10 @@ server = (
 )
 
 # Create a FastAPI app
-app = fastapi.FastAPI(title="Data App", description="Multi-page Marimo Data Application")
+app = fastapi.FastAPI(
+    title="Analizador de Incidencia Delictiva Datos Abiertos",
+    description="Explorador de datos abiertos de Mexico",
+)
 
 # Mount the marimo server
 app.mount("/", server.build())

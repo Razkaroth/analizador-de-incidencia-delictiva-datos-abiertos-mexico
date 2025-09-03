@@ -1,0 +1,9 @@
+services:
+  analizador-de-incidencia-delictiva-datos-abiertos-mexico:
+    build: .
+    ports:
+      - "7860:7860"
+    volumes:
+      - ./pages:/app/pages
+      - ./main.py:/app/main.py
+    command: uvicorn main:app --reload --host 0.0.0.0 --port 7860
